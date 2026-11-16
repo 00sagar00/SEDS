@@ -1,0 +1,10 @@
+credentials.txt
+**/__pycache__/
+**/.ipynb_checkpoints/
+backend/spam_detector.log
+backend/rawData/
+nltk_data/
+backend/testing/test-features.txt
+backend/testing/prob-*.txt
+backend/testing/test-target.txt
+backend/testing/testing-data.txt

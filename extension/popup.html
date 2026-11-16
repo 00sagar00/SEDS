@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=700, height=500, initial-scale=1.0">
+  <title>Spam Mail Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-screen">
+    <div class="login-container">
+      <h2>Login</h2>
+      <input type="text" id="username" placeholder="Gmail Address">
+      <input type="password" id="password" placeholder="16-digit App Password">
+      <button id="login-btn">Login</button>
+      <p id="login-error"></p>
+    </div>
+  </div>
+
+  <!-- Main Interface -->
+  <div id="main-interface" class="hidden">
+    <div class="header">
+      <h2>Spam Mail Detector</h2>
+      <div class="header-buttons">
+        <button id="history-btn">History</button>
+        <button id="logout-btn">Logout</button>
+        <button id="dark-mode-toggle">Dark mode</button>
+      </div>
+    </div>
+    <div class="content">
+      <button id="detect-btn">Detect Batch</button>
+      <!-- Loader Animation -->
+      <div id="loader" class="hidden">Loading...</div>
+      <!-- Results Table -->
+      <table id="results-table">
+        <thead>
+          <tr>
+            <th>Email #</th>
+            <th>Prediction</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="results-body">
+          <!-- Dynamically inserted rows -->
+        </tbody>
+      </table>
+    </div>
+    <!-- History Panel (Static, non-interactive) -->
+    <div id="history-panel" class="hidden">
+      <h3>Detection History (Last 15)</h3>
+      <ul id="history-list"></ul>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
